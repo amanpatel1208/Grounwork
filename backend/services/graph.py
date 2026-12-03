@@ -1,4 +1,4 @@
-"""LangGraph workflow definition for Groundwork (Zamp ASA · PS-3).
+"""LangGraph workflow definition for GrounWork (Zamp ASA · PS-3).
 
 Architecture:
 - Pure Python Nodes (0 LLM Tokens):

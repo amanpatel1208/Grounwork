@@ -30,7 +30,7 @@ async def _autorun_seeded(prospect_ids: list[str]) -> None:
 async def lifespan(_app: FastAPI):
     db.recover_interrupted_runs()
     seeded = db.seed_from_csv()
-    print(f"Groundwork API (Python)  http://127.0.0.1:8788")
+    print(f"GrounWork API (Python)  http://127.0.0.1:8788")
     print(f"Gemini: live ({gemini_model()})" if is_live() else "Gemini: simulated mode (set GEMINI_API_KEY in .env)")
     if seeded:
         print(f"Seeded {len(seeded)} prospects from data/prospects.csv")
@@ -39,7 +39,7 @@ async def lifespan(_app: FastAPI):
     yield
 
 
-app = FastAPI(title="Groundwork API", version="0.1.0", lifespan=lifespan)
+app = FastAPI(title="GrounWork API", version="0.1.0", lifespan=lifespan)
 
 app.add_middleware(
     CORSMiddleware,

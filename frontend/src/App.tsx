@@ -223,7 +223,7 @@ export default function App() {
             <span />
           </div>
           <div className="brand-copy">
-            <div className="brand-name">Groundwork</div>
+            <div className="brand-name">GrounWork</div>
             <div className="brand-tag">prospect → signal → draft</div>
           </div>
           <button
