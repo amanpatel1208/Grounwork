@@ -2,6 +2,8 @@
 
 An answer to the Zamp AI Solutions Associate case study, **PS-3 (GTM / personalised outreach)**.
 
+> 🌐 **Live Demo:** <https://grounwork.netlify.app/>
+
 A rep names a prospect. The process researches public signals, picks **one** hook that is specific and defensible, drafts a short email grounded in that hook, and stops for human review. It never sends automatically.
 
 ![Dashboard](docs/dashboard.png)
